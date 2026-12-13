@@ -1,0 +1,96 @@
+{
+  "businessProfile": {
+    "name": "Ruhunumaya Nature Resorts",
+    "phone": "+94 70 104 0000",
+    "category": "Hotel",
+    "hours": "Open 24 hours (Monday-Saturday listed as Open 24 hours)",
+    "description": "Escape to nature at Ruhunumaya Nature Resorts, Bundala. Enjoy a peaceful and relaxing getaway surrounded by natural beauty. Perfect for families, couples, and nature lovers. 🌿🏡",
+    "address": "Bundala, Sri Lanka",
+    "mapsUrl": "https://maps.google.com/maps/search/Bundala%2C%20Sri%20Lanka/@6.1895,81.1696,17z?hl=en",
+    "coordinates": {
+      "lat": 6.1895,
+      "lng": 81.1696
+    },
+    "email": "ruhunumayanatureresort@gmail.com",
+    "website": null,
+    "accountType": "Business account",
+    "coverImage": "profile/cover.jpg",
+    "profileImage": null
+  },
+  "catalogue": {
+    "categories": [
+      {
+        "name": "Family rooms",
+        "slug": "family-rooms",
+        "items": [
+          {
+            "name": "A frame cabana - family room",
+            "slug": "a-frame-cabana-family-room",
+            "price": "LKR 12,000.00",
+            "originalPrice": "LKR 20,000.00",
+            "description": "Sleeps 4 people",
+            "images": [
+              "family-rooms/a-frame-cabana-family-room/1.jpg",
+              "family-rooms/a-frame-cabana-family-room/2.jpg",
+              "family-rooms/a-frame-cabana-family-room/3.jpg",
+              "family-rooms/a-frame-cabana-family-room/4.jpg",
+              "family-rooms/a-frame-cabana-family-room/5.jpg",
+              "family-rooms/a-frame-cabana-family-room/6.jpg",
+              "family-rooms/a-frame-cabana-family-room/7.jpg"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Double rooms",
+        "slug": "double-rooms",
+        "items": [
+          {
+            "name": "Cottage upstairs room",
+            "slug": "cottage-upstairs-room",
+            "price": "LKR 14,000.00",
+            "originalPrice": "LKR 20,000.00",
+            "description": "Sleeps 2 people",
+            "images": [
+              "double-rooms/cottage-upstairs-room/1.jpg",
+              "double-rooms/cottage-upstairs-room/2.jpg",
+              "double-rooms/cottage-upstairs-room/3.jpg",
+              "double-rooms/cottage-upstairs-room/4.jpg",
+              "double-rooms/cottage-upstairs-room/5.jpg"
+            ]
+          },
+          {
+            "name": "A frame cabana - double room",
+            "slug": "a-frame-cabana-double-room",
+            "price": "LKR 10,000.00",
+            "originalPrice": "LKR 15,000.00",
+            "description": "Sleeps 2 people",
+            "images": [
+              "double-rooms/a-frame-cabana-double-room/1.jpg",
+              "double-rooms/a-frame-cabana-double-room/2.jpg",
+              "double-rooms/a-frame-cabana-double-room/3.jpg",
+              "double-rooms/a-frame-cabana-double-room/4.jpg"
+            ]
+          },
+          {
+            "name": "Cottage downstairs room",
+            "slug": "cottage-downstairs-room",
+            "price": "LKR 12,000.00",
+            "originalPrice": "LKR 18,000.00",
+            "description": "Sleeps 2 people",
+            "images": [
+              "double-rooms/cottage-downstairs-room/1.jpg",
+              "double-rooms/cottage-downstairs-room/2.jpg",
+              "double-rooms/cottage-downstairs-room/3.jpg",
+              "double-rooms/cottage-downstairs-room/4.jpg",
+              "double-rooms/cottage-downstairs-room/5.jpg",
+              "double-rooms/cottage-downstairs-room/6.jpg",
+              "double-rooms/cottage-downstairs-room/7.jpg",
+              "double-rooms/cottage-downstairs-room/8.jpg"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
